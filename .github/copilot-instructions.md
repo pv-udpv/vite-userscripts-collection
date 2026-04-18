@@ -35,8 +35,8 @@
 
 ### CI runner
 
-- This repo currently runs CI on GitHub-hosted runners.
-- For minutes-expensive or long-running jobs, prefer migrating to the self-hosted `[self-hosted, pv-cargo]` runner. See `pv-udpv/gh-runner-infra` for onboarding.
+- CI workflows are not configured in this repo yet.
+- If/when CI is added and jobs become minutes-expensive or long-running, prefer the self-hosted `[self-hosted, pv-cargo]` runner. See `pv-udpv/gh-runner-infra` for onboarding.
 
 ## What to avoid
 
